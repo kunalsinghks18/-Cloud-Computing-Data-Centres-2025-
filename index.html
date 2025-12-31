@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <div class="container">
+    <title>Cloud & Data Center Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>🌍 Cloud Computing & Data Centres (2025)</h1>
+    <p>Search country to view Energy & Water usage</p>
+
+     <select id="search" onchange="showData()">
+    <option value="">Select Country</option>
+    <option value="India">India</option>
+    <option value="USA">USA</option>
+    <option value="China">China</option>
+    <option value="Germany">Germany</option>
+    <option value="Japan">Japan</option>
+</select>
+
+    <button onclick="showData()">Search</button>
+
+
+
+    <div class="cards">
+    <div class="card" id="energyCard">⚡ Energy Usage: -- TWh</div>
+    <div class="card" id="waterCard">💧 Water Usage: -- Billion Litres</div>
+</div>
+
+    <div class="charts">
+       <div class="charts-grid">
+
+    <div class="chart-card">
+        <h3>⚡ Energy Usage</h3>
+        <canvas id="energyChart"></canvas>
+    </div>
+
+    <div class="chart-card">
+        <h3>💧 Water Usage</h3>
+        <canvas id="waterChart"></canvas>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+    <footer>
+    <p>
+        This dashboard presents estimated 2025 energy and water consumption
+        of cloud data centres for educational and research purposes.
+        </div>
+
+    </p>
+</footer>
+
+</body>
+</html>

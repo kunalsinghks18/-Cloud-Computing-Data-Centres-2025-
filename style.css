@@ -1,0 +1,33 @@
+ /* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f4f7fb, #e9eef5);
+    color: #1f2937;
+}
+/* Main container */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+}
+.charts-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.chart-card {
+    flex: 1;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
